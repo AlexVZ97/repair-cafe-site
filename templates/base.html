@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="{{ lang }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block titre %}{{ config.title }}{% endblock titre %}</title>
+  <meta name="description" content="{% block description %}{{ config.description }}{% endblock description %}">
+  <link rel="stylesheet" href="{{ get_url(path='css/style.css') }}">
+</head>
+<body>
+  <a class="lien-evitement" href="#contenu">Aller au contenu</a>
+
+  <header class="entete">
+    <div class="entete__barre conteneur">
+      <a class="logo" href="{{ get_url(path='/') }}">
+        <span class="logo__principal">Repair Café</span>
+        <span class="logo__secondaire">Réseau Lorraine</span>
+      </a>
+
+      <button class="menu-bouton" type="button" aria-expanded="false" aria-controls="menu-principal">
+        Menu
+      </button>
+
+      <nav id="menu-principal" class="menu" aria-label="Menu principal">
+        <ul class="menu__liste">
+          {% for groupe in config.extra.menu %}
+          <li class="menu__groupe">
+            <span class="menu__titre">{{ groupe.titre }}</span>
+            <ul class="menu__sous-liste">
+              {% for lien in groupe.liens %}
+              <li><a href="{{ get_url(path=lien.url) }}">{{ lien.titre }}</a></li>
+              {% endfor %}
+            </ul>
+          </li>
+          {% endfor %}
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenu">
+    {% block contenu %}{% endblock contenu %}
+  </main>
+
+  <footer class="pied">
+    <div class="conteneur pied__grille">
+      <div>
+        <p class="pied__titre">Repair Café – Réseau Lorraine</p>
+        <p>Réparer plutôt que jeter. Participation gratuite et ouverte à toutes et tous.</p>
+      </div>
+      <ul class="pied__liens">
+        {% for groupe in config.extra.menu %}
+        <li><a href="{{ get_url(path=groupe.liens[0].url) }}">{{ groupe.titre }}</a></li>
+        {% endfor %}
+      </ul>
+    </div>
+    <p class="conteneur pied__mention">
+      Site de démonstration réalisé avec Zola dans le cadre d'un projet tutoré – BUT Informatique, IUT Nancy-Charlemagne.
+    </p>
+  </footer>
+
+  <script>
+    const bouton = document.querySelector('.menu-bouton');
+    bouton.addEventListener('click', () => {
+      const ouvert = bouton.getAttribute('aria-expanded') === 'true';
+      bouton.setAttribute('aria-expanded', String(!ouvert));
+      document.body.classList.toggle('menu-ouvert', !ouvert);
+    });
+  </script>
+  {% block scripts %}{% endblock scripts %}
+</body>
+</html>

@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+
+{% block titre %}{{ page.title }} – {{ config.title }}{% endblock titre %}
+
+{% block contenu %}
+<article class="conteneur bloc fiche">
+  <h1>{{ page.title }}</h1>
+  <dl class="fiche__infos">
+    <dt>Lieu</dt><dd>{{ page.extra.lieu }}</dd>
+    <dt>Adresse</dt><dd>{{ page.extra.adresse }}, {{ page.extra.ville }}</dd>
+    <dt>Horaires</dt><dd>{{ page.extra.horaires }}</dd>
+  </dl>
+  <div class="texte">{{ page.content | safe }}</div>
+  <p><a href="{{ get_url(path='repair-cafes/') }}">← Tous les Repair Cafés</a></p>
+</article>
+{% endblock contenu %}

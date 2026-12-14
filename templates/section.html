@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+
+{% block titre %}{{ section.title }} – {{ config.title }}{% endblock titre %}
+
+{% block contenu %}
+<div class="conteneur bloc">
+  <h1>{{ section.title }}</h1>
+  {{ section.content | safe }}
+
+  <ul class="grille-cartes">
+    {% for p in section.pages %}
+    <li class="carte">
+      <h2><a href="{{ p.permalink }}">{{ p.title }}</a></h2>
+      {% if p.extra.adresse %}
+      <p>{{ p.extra.lieu }}<br>{{ p.extra.adresse }}, {{ p.extra.ville }}</p>
+      {% endif %}
+      {% if p.description %}<p>{{ p.description }}</p>{% endif %}
+    </li>
+    {% endfor %}
+  </ul>
+</div>
+{% endblock contenu %}

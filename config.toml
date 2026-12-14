@@ -1,0 +1,31 @@
+base_url = "https://example.org"
+
+title = "Repair Café – Réseau Lorraine"
+description = "Réparer plutôt que jeter : trouvez un Repair Café près de chez vous."
+default_language = "fr"
+
+[markdown]
+
+[extra]
+
+[[extra.menu]]
+titre = "Visiter un Repair Café"
+liens = [
+  { titre = "Un Repair Café, c'est quoi ?", url = "visiter/c-est-quoi/" },
+  { titre = "Comment ça se passe ?", url = "visiter/comment-ca-se-passe/" },
+  { titre = "La Charte", url = "visiter/la-charte/" },
+]
+
+[[extra.menu]]
+titre = "Les Repair Cafés du réseau"
+liens = [
+  { titre = "Trouver un Repair Café", url = "repair-cafes/" },
+]
+
+[[extra.menu]]
+titre = "Le Réseau Lorraine"
+liens = [
+  { titre = "Le projet du Réseau Lorraine", url = "reseau-lorraine/projet/" },
+  { titre = "Créer son Repair Café", url = "reseau-lorraine/creer-son-repair-cafe/" },
+  { titre = "Comment rejoindre le réseau", url = "reseau-lorraine/comment-rejoindre/" },
+]

@@ -1,0 +1,32 @@
+{% extends "base.html" %}
+
+{% block contenu %}
+<section class="banniere">
+  <div class="conteneur">
+    <h1>{{ section.title }}</h1>
+    {{ section.content | safe }}
+    <a class="bouton" href="{{ get_url(path='visiter/c-est-quoi/') }}">Un Repair Café, c'est quoi ?</a>
+  </div>
+</section>
+
+{% set actualites = get_section(path="actualites/_index.md") %}
+<section class="conteneur bloc">
+  <h2>Actualités</h2>
+  <div class="carrousel" data-carrousel>
+    {% for actu in actualites.pages %}
+    <article class="carte carrousel__element">
+      <p class="carte__date">{{ actu.date | date(format="%d/%m/%Y") }}</p>
+      <h3>{{ actu.title }}</h3>
+      {{ actu.content | safe }}
+      {% if actu.extra.lien %}
+      <a href="{{ get_url(path=actu.extra.lien) }}">En savoir plus</a>
+      {% endif %}
+    </article>
+    {% endfor %}
+  </div>
+</section>
+{% endblock contenu %}
+
+{% block scripts %}
+<script src="{{ get_url(path='js/carrousel.js') }}"></script>
+{% endblock scripts %}

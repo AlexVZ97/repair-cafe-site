@@ -1,0 +1,19 @@
+name: Verifier le site
+
+on:
+  pull_request:
+
+env:
+  ZOLA_VERSION: "0.22.1"
+
+jobs:
+  verifier:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Installer Zola
+        run: |
+          curl -sSL "https://github.com/getzola/zola/releases/download/v${ZOLA_VERSION}/zola-v${ZOLA_VERSION}-x86_64-unknown-linux-gnu.tar.gz" \
+            | sudo tar -xz -C /usr/local/bin
+      - name: Compiler le site
+        run: zola build
