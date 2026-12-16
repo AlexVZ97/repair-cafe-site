@@ -8,4 +8,4 @@ ville = "54180 Heillecourt"
 horaires = "18:00 - 20:00"
 +++
 
-Description à compléter.
+Le Repair Café de Heillecourt accueille tous ceux qui veulent réparer un objet du quotidien avec l'aide de bénévoles : petit électroménager, vêtements, vélos, informatique.
