@@ -6,7 +6,7 @@ weight = 2
 ## Vous souhaitez lancer un Repair Café dans votre commune en Lorraine ?
 
 ### *Une belle initiative, ouverte à tous, qui permet à la fois de réduire les déchets, de partager des savoir-faire et de créer du lien entre habitants.*
-**Bonne nouvelle** : vous n’êtes pas seuls. Les Repair Cafés du Réseau Lorraine peuvent vous accompagner au démarrage, partager leur expérience et vous donner des conseils concrets. N’hésitez pas à *nous contacter*.
+**Bonne nouvelle** : vous n’êtes pas seuls. Les Repair Cafés du Réseau Lorraine peuvent vous accompagner au démarrage, partager leur expérience et vous donner des conseils concrets. N’hésitez pas à [nous contacter](mailto:contact@repair-cafes-lorraine.org).
 
 ### *Avant de démarrer*
 
@@ -44,7 +44,7 @@ Il est aussi important de mettre en place un rythme régulier. Une rencontre par
 
 ### *Pour vous aider à démarrer*
 
-**www.repaircafe.org**, la Fondation Repair Café propose un kit complet qui regroupe tout le nécessaire pour bien s’organiser :
+Sur **[www.repaircafe.org](https://www.repaircafe.org)**, la Fondation Repair Café propose un kit complet qui regroupe tout le nécessaire pour bien s’organiser :
 
 - Un guide pratique (organisation, sécurité, communication…)
 
@@ -71,4 +71,5 @@ Une participation unique de 49 € est à verser à Repair Café international q
 - Vous pouvez disposer d’une page dédiée pour communiquer
 
 - Vous avez accès à des ressources et à certains avantages partenaires
-Si vous rejoignez le réseau Lorraine **contact@repair-cafes-lorraine.org**, vous pourrez également participer à des temps d’échange ou des formations, pour continuer à apprendre et développer de nouvelles compétences
+
+Si vous rejoignez le réseau Lorraine ([contact@repair-cafes-lorraine.org](mailto:contact@repair-cafes-lorraine.org)), vous pourrez également participer à des temps d’échange ou à des formations, pour continuer à apprendre et développer de nouvelles compétences.

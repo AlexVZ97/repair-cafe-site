@@ -9,7 +9,7 @@ weight = 1
 
 **Le principe est simple :** tenter de réparer et donner une seconde vie aux objets que vous pensiez jeter. L’objectif est de réparer ensemble, de regarder et d’apprendre, et d’échanger des techniques autour d’un café.
 
-Vous pouvez apporter tous types d’objets de votre quotidien (sauf informatique, smartphones et engins à moteur thermiques). Aucune inscription ni rendez-vous pour venir. C’est ouvert à toutes et tous !
+Vous pouvez apporter tous types d’objets de votre quotidien (sauf informatique, smartphones et engins à moteur thermique). Aucune inscription ni rendez-vous pour venir. C’est ouvert à toutes et tous !
 
 Les réparations sont participatives : vous devez être présent et participer aux différentes étapes de la tentative de réparation dans la mesure de vos moyens et de vos connaissances, et pour expliquer la panne et le fonctionnement normal de votre appareil au dépan’acteur.
 
