@@ -27,7 +27,7 @@ zola serve
 | `.github/workflows/` | Déploiement automatique et vérification des pull requests | Alejandro |
 | `content/_index.md`, `content/actualites/`, `templates/index.html`, `static/js/carrousel.js` | Accueil et actualités défilantes | Ndeye Khady |
 | `content/visiter/`, `content/reseau-lorraine/`, `templates/section.html`, `templates/page.html` | Pages de texte | André Alan |
-| `content/repair-cafes/`, `templates/repair-cafe.html` | « Trouver un Repair Café » et fiches | F. Kinning |
+| `content/repair-cafes/`, `templates/repair-cafe.html` | « Trouver un Repair Café » et fiches | F. Kinnig |
 
 ## Modèle de contenu (à respecter : le CMS en dépend)
 
