@@ -6,7 +6,7 @@ lieu = "IUT Nancy-Charlemagne"
 adresse = "2ter Boulevard Charlemagne"
 ville = "54000 Nancy"
 horaires = "17:30 - 19:30"
-referent = "Gérôme Canals - gerome.canals@repair-cafes-lorraine.org - 06 30 49 87 79"
+referent = "gerome.canals@repair-cafes-lorraine.org"
 +++
 
 Ouvert au grand public, le Repair Café de l'IUT Nancy-Charlemagne fonctionne tous les premiers mercredi de chaque mois, d'octobre à juillet.
