@@ -198,10 +198,56 @@ h1, h2, h3 { line-height: 1.25; }
   gap: 1rem;
 }
 
+/* Chiffres clés de l'accueil */
+.chiffre {
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--vert);
+  margin: 0;
+}
+
+/* Actualités : en grille tant que le JavaScript n'est pas chargé */
 .carrousel {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
   gap: 1rem;
+}
+
+/* Carrousel : activé par static/js/carrousel.js (classe carrousel--actif) */
+.carrousel.carrousel--actif {
+  display: flex;
+  gap: 1rem;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+}
+.carrousel.carrousel--actif::-webkit-scrollbar { display: none; }
+.carrousel.carrousel--actif .carrousel__element {
+  flex: 0 0 min(85%, 400px);
+  scroll-snap-align: start;
+}
+.carrousel__controles {
+  display: flex;
+  justify-content: flex-end;
+  gap: .5rem;
+  margin-top: .75rem;
+}
+.carrousel__bouton {
+  font: inherit;
+  font-size: 1.1rem;
+  width: 2.5rem;
+  height: 2.5rem;
+  border: 1px solid var(--bordure);
+  border-radius: var(--rayon);
+  background: var(--blanc);
+  color: var(--vert);
+  cursor: pointer;
+}
+.carrousel__bouton:hover { background: var(--creme); }
+.carrousel__bouton:focus-visible,
+.carrousel.carrousel--actif:focus-visible {
+  outline: 3px solid var(--orange);
+  outline-offset: 2px;
 }
 
 .texte { max-width: 70ch; }
