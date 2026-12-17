@@ -56,6 +56,7 @@ lieu = "Maison du temps libre"
 adresse = "11 rue Gustave Lemaire"
 ville = "54180 Heillecourt"
 horaires = "18:00 - 20:00"
+referent = "contact@exemple.fr"   # email de contact (facultatif)
 +++
 Description.
 ```
@@ -68,6 +69,23 @@ title = "La Charte"
 weight = 3          # ordre dans la rubrique
 +++
 Texte de la page, en Markdown.
+```
+
+**Page d'accueil** – `content/_index.md`
+
+```toml
++++
+title = "Réparer plutôt que jeter !"
+
+[extra]
+pratique = [                                 # blocs « Venir à un Repair Café »
+  { titre = "Gratuit et sans inscription", texte = "..." },
+]
+chiffres = [                                 # chiffres clés « Le réseau en 2025 »
+  { valeur = "110", libelle = "bénévoles" },
+]
++++
+Texte d'introduction.
 ```
 
 ## Règles de travail

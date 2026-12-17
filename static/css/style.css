@@ -198,7 +198,6 @@ h1, h2, h3 { line-height: 1.25; }
   gap: 1rem;
 }
 
-/* Chiffres clés de l'accueil */
 .chiffre {
   font-size: 2rem;
   font-weight: 700;
@@ -206,14 +205,12 @@ h1, h2, h3 { line-height: 1.25; }
   margin: 0;
 }
 
-/* Actualités : en grille tant que le JavaScript n'est pas chargé */
 .carrousel {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
   gap: 1rem;
 }
 
-/* Carrousel : activé par static/js/carrousel.js (classe carrousel--actif) */
 .carrousel.carrousel--actif {
   display: flex;
   gap: 1rem;
@@ -287,4 +284,12 @@ h1, h2, h3 { line-height: 1.25; }
   border-top: 1px solid #3a4440;
   padding-block: 1rem;
   margin-top: 2rem;
+}
+
+.grille-chiffres {
+  grid-template-columns: repeat(4, 1fr);
+}
+
+@media (max-width: 700px) {
+  .grille-chiffres { grid-template-columns: repeat(2, 1fr); }
 }

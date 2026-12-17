@@ -9,4 +9,4 @@ horaires = "18:00 - 20:00"
 referent = "repair.cafe.heillecourt@gmail.com"
 +++
 
-Le Repair Café de Heillecourt accueille tous ceux qui veulent réparer un objet du quotidien avec l'aide de bénévoles : petit électroménager, vêtements, vélos, informatique.
+Le Repair Café de Heillecourt accueille tous ceux qui veulent réparer un objet du quotidien avec l'aide de bénévoles : petit électroménager, vêtements, vélos.
