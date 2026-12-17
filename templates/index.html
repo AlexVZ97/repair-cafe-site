@@ -13,7 +13,7 @@
 <section class="conteneur bloc">
   <h2>Actualités</h2>
   <div class="carrousel" data-carrousel>
-    {% for actu in actualites.pages %}
+    {% for actu in actualites.pages | sort(attribute="date") | reverse %}
     <article class="carte carrousel__element">
       <p class="carte__date">{{ actu.date | date(format="%d/%m/%Y") }}</p>
       <h3>{{ actu.title }}</h3>
@@ -25,6 +25,34 @@
     {% endfor %}
   </div>
 </section>
+
+{% if section.extra.pratique %}
+<section class="conteneur bloc">
+  <h2>Venir à un Repair Café</h2>
+  <ul class="grille-cartes">
+    {% for p in section.extra.pratique %}
+    <li class="carte">
+      <h3>{{ p.titre }}</h3>
+      <p>{{ p.texte }}</p>
+    </li>
+    {% endfor %}
+  </ul>
+</section>
+{% endif %}
+
+{% if section.extra.chiffres %}
+<section class="conteneur bloc">
+  <h2>Le réseau en 2025</h2>
+  <ul class="grille-cartes">
+    {% for c in section.extra.chiffres %}
+    <li class="carte">
+      <p class="chiffre">{{ c.valeur }}</p>
+      <p>{{ c.libelle }}</p>
+    </li>
+    {% endfor %}
+  </ul>
+</section>
+{% endif %}
 {% endblock contenu %}
 
 {% block scripts %}
